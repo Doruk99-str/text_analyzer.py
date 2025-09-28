@@ -1,0 +1,10 @@
+def analyze_text(text):
+    words = text.split()
+    sentences = text.count(".") + text.count("!") + text.count("?")
+    print(f"Words: {len(words)}")
+    print(f"Characters: {len(text)}")
+    print(f"Sentences: {sentences}")
+
+if __name__ == "__main__":
+    sample = "Hello world! This is a simple text analyzer."
+    analyze_text(sample)
